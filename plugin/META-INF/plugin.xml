@@ -1,0 +1,37 @@
+<idea-plugin>
+  <id>com.xhsj.androidstudio.zhcn</id>
+  <name>Android Studio 全中文语言包（XH 增强版）</name>
+  <version>1.0.0</version>
+  <vendor url="https://github.com/">XHSJ</vendor>
+
+  <idea-version since-build="242" until-build="262.*"/>
+
+  <description><![CDATA[
+<p>让 Android Studio 说中文：在官方 242 版简体语言包的基础上，补齐 2026.2（build 262）缺失的 key，
+并把官方包中大量"值为英文"的条目重新翻译，使菜单、设置、弹窗、项目同步提示、设计器（组件面板、组件树、
+属性面板分组与属性名）尽可能完整地显示中文。</p>
+
+<p><b>本插件提供语言包本体。</b></p>
+
+<p>设计器内部（属性行名"中文(英文名)"、约束面板、组件面板条目等）的文字来自 IDE 自带 jar 的 class 常量池，
+无法由普通插件覆盖，需要另行执行仓库中 <code>patches/</code> 下的补丁脚本（见 README）。</p>
+
+<p>属性名采用「中文显示 + 英文括号」形式，例如 <code>宽度(layout_width)</code>、<code>可见性(visibility)</code>，
+既看得懂又不影响对照文档。</p>
+  ]]></description>
+
+  <change-notes><![CDATA[
+<ul>
+  <li><b>1.0.0</b>（2026-12-01）：首次发布。基于官方 242.152 简体包 + 官方 2026.2 繁体包（ICU4J 繁转简 + 术语校正）
+  扩展，新增 192 个资源、补齐 7628 个 key；插件图标为自定义 logo。</li>
+</ul>
+  ]]></change-notes>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <locale>zh-CN</locale>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <languageBundle locale="zh-CN"/>
+  </extensions>
+</idea-plugin>

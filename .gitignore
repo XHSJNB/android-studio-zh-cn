@@ -1,0 +1,16 @@
+# 构建临时产物
+work/
+*.tmp
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+*.iml
+
+# 系统
+Thumbs.db
+desktop.ini
