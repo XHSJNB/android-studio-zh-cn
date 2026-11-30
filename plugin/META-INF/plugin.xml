@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>com.xhsj.androidstudio.zhcn</id>
-  <name>Android Studio 全中文语言包（XH 增强版）</name>
-  <version>1.0.0</version>
+  <name>Android Studio 小花汉化</name>
+  <version>1.0.1</version>
   <vendor url="https://github.com/">XHSJ</vendor>
 
   <idea-version since-build="242" until-build="262.*"/>
@@ -22,8 +22,10 @@
 
   <change-notes><![CDATA[
 <ul>
+  <li><b>1.0.1</b>（2026-12-01）：插件更名为「Android Studio 小花汉化」；图标改为 SVG（含暗色变体），修复插件列表
+  里不显示图标的问题。</li>
   <li><b>1.0.0</b>（2026-12-01）：首次发布。基于官方 242.152 简体包 + 官方 2026.2 繁体包（ICU4J 繁转简 + 术语校正）
-  扩展，新增 192 个资源、补齐 7628 个 key；插件图标为自定义 logo。</li>
+  扩展，新增 192 个资源、补齐 7628 个 key。</li>
 </ul>
   ]]></change-notes>
 

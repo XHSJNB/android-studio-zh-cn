@@ -1,4 +1,4 @@
-# Android Studio 全中文语言包（XH 增强版）
+# Android Studio 小花汉化
 
 把 Android Studio 2026.2（Rabbit，build `262.*`）的中文界面补齐到官方语言包没覆盖的地方，并附带把设计器（Designer）
 内部文字汉化的补丁脚本。
@@ -12,7 +12,7 @@
 
 | 层级 | 内容 | 由谁提供 |
 | --- | --- | --- |
-| 语言包层 | 菜单、设置、对话框、检查提示、项目同步提示、Gradle 脚本节点等 | 本插件（纯资源，可正常安装卸载） |
+| 语言包层 | 菜单、设置、对话框、检查提示、项目同步提示、Gradle 脚本节点等 | 本插件「Android Studio 小花汉化」（纯资源，可正常安装卸载） |
 | 设计器层 | 组件面板条目、组件树、属性面板分组与**属性行名**（`宽度(layout_width)`）、约束面板行 | `patches/` 脚本（改写 IDE 自带 jar 的 class 常量池） |
 
 第二层之所以不能放进插件：那些文字硬编码在 `android.jar` / `design-tools.jar` 的 class 常量池里，普通插件
@@ -20,7 +20,7 @@
 
 ## 安装
 
-1. 下载 `dist/android-studio-zh-cn-1.0.0.jar`。
+1. 下载 `dist/android-studio-zh-cn-1.0.1.jar`。
 2. Android Studio → `Settings/Preferences` → `Plugins` → 齿轮菜单 → `Install Plugin from Disk…`，选择该 jar，
    重启 IDE。
 3. 若之前装过官方中文语言包，请先卸载它（两个插件都声明 `zh-CN`，同时存在会冲突）。
@@ -78,3 +78,4 @@ python build_plugin.py
 ## License
 
 MIT（脚本与插件封装部分）；语言包资源版权归 JetBrains 所有，见 `LICENSE`。
+
